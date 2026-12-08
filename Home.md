@@ -21,3 +21,8 @@ Este es el aspecto que tiene el vscode con el hola mundo ejecutado, y los paquet
 ![](https://github.com/Obijuan/Learn-Text-UI/blob/main/Log/images/2026-12-08-img-01-Hola-mundo.png)  
 
 Ya tengo el hola mundo funcionando, lo puedo ejecutar y lo puedo depurar
+
+## test-02.py
+
+Primer ejemplo con textual
+
