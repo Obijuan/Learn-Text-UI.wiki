@@ -116,5 +116,40 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-Text-UI/blob/main/Log/images/2026-12-08-img-05-Label.png)  
 
+## Boton: test-05.py
+
+Ejemplo de un botón. Al apretarlo se sale de la aplicación
+
+El botón se crea con la clase `Button()`. Cuando se aprieta se sale de la aplicación. A cada botón creado se le asigna una ideantificación (atributo id), que luego se usa para identificar el pulsador apretado
+
+```python
+#!/usr/bin/env python3
+
+from textual.app import App, ComposeResult
+from textual.widgets import Button
+
+
+class MyApp(App):
+    def compose(self) -> ComposeResult:
+        yield Button("Salir", id="btn-salir")
+
+    # -- Funcion de retrollamada del pulsador
+    def on_button_pressed(self, event: Button.Pressed) -> None:
+
+        # -- Comprobar el boton de salir. Si pulsado, se termina
+        if event.button.id == "btn-salir":
+            self.exit()
+
+
+if __name__ == "__main__":
+    app = MyApp()
+    app.run()
+```
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-Text-UI/blob/main/Log/images/2026-12-08-img-06-button.png)  
+
+El testo `Salir` aparece blanco porque tiene el foco (y por tanto, si se aprieta enter se aprieta el botón)
+
 
 
