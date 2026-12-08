@@ -65,6 +65,33 @@ Cuando se ejecuta un elemento de la clase App, se entra en el **modo aplicación
 
 En este ejemplo se captura el evento `mount` que se produce cuando se entra en el modo aplicación: es decir, cuando arranca la aplicación. En cuanto se produce ese evento se cambia el color del fondo a azul
 
+```python
+#!/usr/bin/env python3
+
+# -- Evento mount: Este evento se genera cuando se entra en el modo
+# -- aplicacion
+from textual.app import App
+
+
+class EventApp(App):
+
+    # -- Funcion de retrollamada: Se ejecuta al arrancar la
+    # -- aplicación
+    def on_mount(self) -> None:
+
+        # -- Cambiar el color del fondo
+        self.screen.styles.background = "darkblue"
+
+
+if __name__ == "__main__":
+    app = EventApp()
+    app.run()
+```
+
+Esto es lo que aparece al ejecutarlo:
+
+![](https://github.com/Obijuan/Learn-Text-UI/blob/main/Log/images/2026-12-08-img-04-blue-background.png)  
+
 
 
 
