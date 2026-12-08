@@ -8,7 +8,7 @@ Quiero experimentar con interfaces de texto para crear aplicaciones de circuitos
 
 Ya he instalado **textual** en un entorno virtual. Estoy usando el VSCode. Para hacer las pruebas he creado este "hola mundo":
 
-* **test-01.py**
+## test-01.py
 
 ```python
 #!/usr/bin/env python3
