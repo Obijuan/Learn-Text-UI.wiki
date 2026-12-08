@@ -151,5 +151,103 @@ Este es el resultado:
 
 El testo `Salir` aparece blanco porque tiene el foco (y por tanto, si se aprieta enter se aprieta el botón)
 
+## LEDon: test-06.py
+
+Vamos a crear nuestro propio widget: un LED. Pero empezamos por lo más básico. Es un LED que siempre está encendido. Para dibujarlo hay que llamar al métido `self.update()`, pasándolo como argumento la cadena de texto que dibuja el widget. Lo vamos a dibujar con el carácter `O`
+
+La aplicación construye un led, e invoca a la función `on_mount()`. Esta función es para dibujar el LED inicialmente
+
+```python
+#!/usr/bin/env python3
+from textual.app import App, ComposeResult
+from textual.widgets import Static
+
+# ------ LED encendido
+
+
+# -- Widget: Un LED siempre encendido
+class Led(Static):
+
+    # -- Este método se ejecuta al comienzo
+    def on_mount(self):
+
+        # -- Actualizar la visualizacion
+        self.update("O")
+
+
+class MyApp(App):
+    def compose(self) -> ComposeResult:
+        yield Led()
+
+
+if __name__ == "__main__":
+    app = MyApp()
+    app.run()
+```
+
+La ejecución NO es muy espectacular. Simplemente muestra el carácter `O`
+
+![](https://github.com/Obijuan/Learn-Text-UI/blob/main/Log/images/2026-12-08-img-07-ledon.png)  
+
+Pero ahora el LED es un WIDGET, y por tanto podemos añadir los métodos que queramos
+
+## LED-button: test-07.py
+
+Ahora creamos el método `set_state()` en el LED, para cambiar su estado. En función de este estado, se dibuja el carácter `*` (apagado) o `O` (encendido)
+
+Desde la aplicación principal se crea un led (que por defecto está apagado). Al apretarse el botón ON se enciende este led
+
+```python
+#!/usr/bin/env python3
+from textual.app import App, ComposeResult
+from textual.widgets import Static, Button
+
+
+class Led(Static):
+
+    def set_state(self, state: bool):
+        """Establecer el estado del LED"""
+
+        # -- Obtener el caracter a mostrar en funcion del estado
+        car = "O" if state else "*"
+
+        # -- Actualizar la visualización del widget
+        self.update(car)
+
+    def on_mount(self):
+        """Dibujar el LED inicial"""
+
+        # -- LED apagado, inicialmente
+        self.set_state(False)
+
+
+class MyApp(App):
+
+    # -- Crear el led
+    led = Led()
+
+    # -- Renderizado
+    def compose(self) -> ComposeResult:
+
+        # -- Dibujar el LED
+        yield self.led
+
+        # -- Dibujar pulsador ON
+        yield Button("ON", id="btn_on")
+
+    # -- Retrollamada del boton
+    def on_button_pressed(self, event: Button.Pressed) -> None:
+
+        # -- Solo hay un boton: Activar el led!
+        self.led.set_state(True)
+
+
+if __name__ == "__main__":
+    app = MyApp()
+    app.run()
+```
+
+Esto es lo que aparece al arrancar la aplicación:
+
 
 
