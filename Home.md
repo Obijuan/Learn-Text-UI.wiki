@@ -1,0 +1,9 @@
+# LOG
+
+Pruebas y experimentos sobre las Interfaces de usuario en modo texto
+
+# 2026-12-08
+
+Quiero experimentar con interfaces de texto para crear aplicaciones de circuitos digitales. Quiero simular primero botones y luces, y luego puertas lógicas. Pero para ello tengo que aprender más sobre las TUI. Voy a utilizar el lenguaje python, y voy a comentar aprendiendo sobre la biblioteca textual: https://github.com/textualize/textual
+
+
