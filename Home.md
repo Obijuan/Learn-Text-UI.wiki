@@ -249,5 +249,13 @@ if __name__ == "__main__":
 
 Esto es lo que aparece al arrancar la aplicación:
 
+![](https://github.com/Obijuan/Learn-Text-UI/blob/main/Log/images/2026-12-08-img-08-button-led-off.png)  
+
+Al apretar el botón sucede esto:
+
+![](https://github.com/Obijuan/Learn-Text-UI/blob/main/Log/images/2026-12-08-img-09-button-led-on.png)  
+
+¡El LED cambia de estado!
+
 
 
