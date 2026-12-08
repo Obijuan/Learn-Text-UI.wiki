@@ -6,4 +6,13 @@ Pruebas y experimentos sobre las Interfaces de usuario en modo texto
 
 Quiero experimentar con interfaces de texto para crear aplicaciones de circuitos digitales. Quiero simular primero botones y luces, y luego puertas lógicas. Pero para ello tengo que aprender más sobre las TUI. Voy a utilizar el lenguaje python, y voy a comentar aprendiendo sobre la biblioteca textual: https://github.com/textualize/textual
 
+Ya he instalado **textual** en un entorno virtual. Estoy usando el VSCode. Para hacer las pruebas he creado este "hola mundo":
+
+```python
+#!/usr/bin/env python3
+
+print("Hola mundo!!")
+print("vamooooss")
+```
+Este es el aspecto que tiene el vscode con el hola mundo ejecutado, y los paquetes de textualice instalados. Para su instalación he seguido las instrucciones de aquí: https://textual.textualize.io/getting_started/
 
