@@ -31,5 +31,9 @@ obijuan@JANEL:~/Develop/Learn-Text-UI$ . .venv/bin/activate
 (.venv) obijuan@JANEL:~/Develop/Learn-Text-UI$ python -m textual
 ```
 
+Esto es lo que nos aparece:
+
+![](https://github.com/Obijuan/Learn-Text-UI/blob/main/Log/images/2026-12-08-img-02-Textual-demo.png)
+
 
 
