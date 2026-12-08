@@ -59,4 +59,9 @@ Al ejecutarlo sale esto:
 
 ![](https://github.com/Obijuan/Learn-Text-UI/blob/main/Log/images/2026-12-08-img-03-minimal-app.png)  
 
+Cuando se ejecuta un elemento de la clase App, se entra en el **modo aplicación**. En este modo se apropia del teclado, y ya no se hace eco de todo lo que se teclea, hasta que se termine la app, y se finaliza este modo
+
+## Eventos: test-03.py
+
+
 
