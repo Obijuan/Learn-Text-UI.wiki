@@ -92,6 +92,29 @@ Esto es lo que aparece al ejecutarlo:
 
 ![](https://github.com/Obijuan/Learn-Text-UI/blob/main/Log/images/2026-12-08-img-04-blue-background.png)  
 
+## Label: test-04.py 
+
+Este es el programa "hola mundo" que imprime un mensaje en la pantalla. En la aplicación existe la **función generadora** `compose`. Es un generador de widgets. En este ejemplo sólo hay 1 widget: Label(), que crea un widget que consiste únicamente en un texto. La palabra reservada `yield` devuelve el widget y detiene el generador
+
+```python
+#!/usr/bin/env python3
+from textual.app import App, ComposeResult
+from textual.widgets import Label
+
+
+class HolaMundoApp(App):
+    def compose(self) -> ComposeResult:
+        yield Label("Hola mundo")
+
+
+if __name__ == "__main__":
+    app = HolaMundoApp()
+    app.run()
+```
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-Text-UI/blob/main/Log/images/2026-12-08-img-05-Label.png)  
 
 
 
