@@ -16,3 +16,5 @@ print("vamooooss")
 ```
 Este es el aspecto que tiene el vscode con el hola mundo ejecutado, y los paquetes de textualice instalados. Para su instalación he seguido las instrucciones de aquí: https://textual.textualize.io/getting_started/
 
+![](https://github.com/Obijuan/Learn-Text-UI/blob/main/Log/images/2026-12-08-img-01-Hola-mundo.png)  
+
