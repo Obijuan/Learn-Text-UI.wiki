@@ -22,7 +22,14 @@ Este es el aspecto que tiene el vscode con el hola mundo ejecutado, y los paquet
 
 Ya tengo el hola mundo funcionando, lo puedo ejecutar y lo puedo depurar
 
-## test-02.py
+## Ejemplos de textual
 
-Primer ejemplo con textual
+Nos metemos en el entorno virtual y ejecutamos el módulo textual para ver los ejemplos:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-Text-UI$ . .venv/bin/activate
+(.venv) obijuan@JANEL:~/Develop/Learn-Text-UI$ python -m textual
+```
+
+
 
