@@ -35,5 +35,28 @@ Esto es lo que nos aparece:
 
 ![](https://github.com/Obijuan/Learn-Text-UI/blob/main/Log/images/2026-12-08-img-02-Textual-demo.png)
 
+## test-02.py
+
+Este es el primer ejemplo de uso de Textual. Simplemente arranca una aplicación que no hace nada. Pone la pantalla en negro. Se termina apretando Ctrl-q
+
+```python
+#!/usr/bin/env python3
+
+from textual.app import App
+
+# -- Aplicación de Textual
+class MyApp(App):
+    pass
+
+
+# -- Crear la aplicacion y ejecutarla
+if __name__ == "__main__":
+    app = MyApp()
+    app.run()
+```
+
+Al ejecutarlo sale esto:
+
+![](https://github.com/Obijuan/Learn-Text-UI/blob/main/Log/images/2026-12-08-img-03-minimal-app.png)  
 
 
