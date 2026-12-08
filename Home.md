@@ -8,6 +8,8 @@ Quiero experimentar con interfaces de texto para crear aplicaciones de circuitos
 
 Ya he instalado **textual** en un entorno virtual. Estoy usando el VSCode. Para hacer las pruebas he creado este "hola mundo":
 
+* **test-01.py**
+
 ```python
 #!/usr/bin/env python3
 
@@ -18,3 +20,4 @@ Este es el aspecto que tiene el vscode con el hola mundo ejecutado, y los paquet
 
 ![](https://github.com/Obijuan/Learn-Text-UI/blob/main/Log/images/2026-12-08-img-01-Hola-mundo.png)  
 
+Ya tengo el hola mundo funcionando, lo puedo ejecutar y lo puedo depurar
