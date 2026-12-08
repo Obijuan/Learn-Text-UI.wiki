@@ -63,5 +63,8 @@ Cuando se ejecuta un elemento de la clase App, se entra en el **modo aplicación
 
 ## Eventos: test-03.py
 
+En este ejemplo se captura el evento `mount` que se produce cuando se entra en el modo aplicación: es decir, cuando arranca la aplicación. En cuanto se produce ese evento se cambia el color del fondo a azul
+
+
 
 
